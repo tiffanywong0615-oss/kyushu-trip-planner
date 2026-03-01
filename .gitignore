@@ -1,0 +1,24 @@
+# Node.js
+node_modules/
+npm-debug.log
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.sublime-workspace
+*.sublime-project
